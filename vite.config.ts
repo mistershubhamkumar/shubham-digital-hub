@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => {
       'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(env.VITE_SUPABASE_URL || env.NEXT_PUBLIC_SUPABASE_URL),
       'import.meta.env.VITE_SUPABASE_ANON_KEY': JSON.stringify(env.VITE_SUPABASE_ANON_KEY || env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || env.NEXT_PUBLIC_SUPABASE_ANON_KEY),
     },
-    server: { host: '0.0.0.0' },
+    server: { host: '0.0.0.0', allowedHosts: ['sb-5h16ukogtcwc.vercel.run'] },
     preview: { host: '0.0.0.0' },
   }
 })
